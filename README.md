@@ -7,6 +7,9 @@
 - 普通版：[`云母 v2个人修改公开版.cskin`](./云母%20v2个人修改公开版.cskin)（[raw](https://raw.githubusercontent.com/Yjwj205/yuanshu-skins/main/云母%20v2个人修改公开版.cskin)）
 - 双拼版：[`云母 v2双拼版.cskin`](./云母%20v2双拼版.cskin)（[raw](https://raw.githubusercontent.com/Yjwj205/yuanshu-skins/main/云母%20v2双拼版.cskin)）
   - 与普通版相同，另外在切换到小鹤双拼 / 自然码双拼方案时，按键底部自动常驻显示双拼韵母与 zh/ch/sh 助记
+- 14键版：[`云母 v2 14键版.cskin`](./云母%20v2%2014键版.cskin)（[raw](https://raw.githubusercontent.com/Yjwj205/yuanshu-skins/main/云母%20v2%2014键版.cskin)）
+  - QW ER TY UI OP / AS DF GH JK L / ZX CV BN M 双键布局，键底标注自然码双拼助记（切到小鹤方案自动换成小鹤助记）
+  - 需要配合 14 键 Rime 方案使用（例如万象的「中文十四键」）；按键发送的是每组第一个字母（QW→q、ER→e…）
 
 ## 安装
 
